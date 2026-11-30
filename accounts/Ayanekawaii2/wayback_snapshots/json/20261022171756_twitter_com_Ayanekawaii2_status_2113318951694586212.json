@@ -1,0 +1,189 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1786771245750755328",
+    "conversation_id": "2113261814524059844",
+    "created_at": "2026-10-22T17:17:56.000Z",
+    "display_text_range": [
+      12,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T18:17:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113318951694586212"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1886047359618129920",
+          "start": 0,
+          "username": "RatsuroAko"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113318951694586212",
+    "in_reply_to_user_id": "1886047359618129920",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113304623599735122",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@RatsuroAko 我最喜欢的穿阿迪的直女☺️"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2113304623599735122].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2113304623599735122",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2113304623599735122"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1786771245750755328",
+        "conversation_id": "2113261814524059844",
+        "created_at": "2026-10-22T17:17:56.000Z",
+        "display_text_range": [
+          12,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T18:17:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113318951694586212"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1886047359618129920",
+              "start": 0,
+              "username": "RatsuroAko"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113318951694586212",
+        "in_reply_to_user_id": "1886047359618129920",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113304623599735122",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@RatsuroAko 我最喜欢的穿阿迪的直女☺️"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-04T14:54:06.000Z",
+        "description": "小白是我家狗的名字@todorokidoya1\n你可能需要的刻板印象：08/isfp/she/her/Bisexual丨🇯🇵東京留学生/学部考学中丨视奸随意 我开心全世界第一重要",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 9,
+                "username": "todorokidoya1"
+              }
+            ]
+          }
+        },
+        "id": "1786771245750755328",
+        "is_identity_verified": false,
+        "location": "不死会相逢",
+        "most_recent_tweet_id": "2113318951694586212",
+        "name": "萌小月",
+        "pinned_tweet_id": "2056314378048450652",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1786771245750755328/1780847448",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089218334667788288/kDANtfwN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 517,
+          "following_count": 323,
+          "like_count": 2898,
+          "listed_count": 2,
+          "media_count": 331,
+          "tweet_count": 3177
+        },
+        "url": "",
+        "username": "Ayanekawaii2",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-02T13:41:56.000Z",
+        "description": "美女的救星，少妇的天堂",
+        "id": "1886047359618129920",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2095893012878664106",
+        "name": "カナシミ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1886047359618129920/1782975593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110709691638833152/PfKvmt1W_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 67,
+          "following_count": 67,
+          "like_count": 12063,
+          "listed_count": 0,
+          "media_count": 406,
+          "tweet_count": 3953
+        },
+        "url": "",
+        "username": "RatsuroAko",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

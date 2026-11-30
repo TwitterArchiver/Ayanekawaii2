@@ -1,0 +1,231 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1786771245750755328",
+    "conversation_id": "2105895184248811627",
+    "created_at": "2026-10-02T14:28:00.000Z",
+    "display_text_range": [
+      15,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-02T15:28:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106028428113871182"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2024561362874355717",
+          "start": 0,
+          "username": "batsu_emotion"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106028428113871182",
+    "in_reply_to_user_id": "2024561362874355717",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106012505596440577",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@batsu_emotion 对呀。。。自己国家的选手 别的国家的选手 赛事主办方 到底尊重谁了😂"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1786771245750755328",
+        "conversation_id": "2105895184248811627",
+        "created_at": "2026-10-02T14:28:00.000Z",
+        "display_text_range": [
+          15,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T15:28:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106028428113871182"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2024561362874355717",
+              "start": 0,
+              "username": "batsu_emotion"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106028428113871182",
+        "in_reply_to_user_id": "2024561362874355717",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106012505596440577",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@batsu_emotion 对呀。。。自己国家的选手 别的国家的选手 赛事主办方 到底尊重谁了😂"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2024561362874355717",
+        "conversation_id": "2105895184248811627",
+        "created_at": "2026-10-02T13:24:43.000Z",
+        "display_text_range": [
+          14,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T14:24:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106012505596440577"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1786771245750755328",
+              "start": 0,
+              "username": "Ayanekawaii2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106012505596440577",
+        "in_reply_to_user_id": "1786771245750755328",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 14,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105895184248811627",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Ayanekawaii2 好骂我觉得这样特别不尊重人"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-04T14:54:06.000Z",
+        "description": "小白是我家狗的名字@todorokidoya1\n你可能需要的刻板印象：08/isfp/she/her/Bisexual丨🇯🇵東京留学生/学部考学中/日本語N2レベル丨低精力低能量社交苦手 消息随机回丨视奸随意 我开心全世界第一重要",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 9,
+                "username": "todorokidoya1"
+              }
+            ]
+          }
+        },
+        "id": "1786771245750755328",
+        "is_identity_verified": false,
+        "location": "不死会相逢",
+        "most_recent_tweet_id": "2106028428113871182",
+        "name": "萌小月",
+        "pinned_tweet_id": "2056314378048450652",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1786771245750755328/1780847448",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089218334667788288/kDANtfwN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 514,
+          "following_count": 324,
+          "like_count": 2666,
+          "listed_count": 2,
+          "media_count": 323,
+          "tweet_count": 3130
+        },
+        "url": "",
+        "username": "Ayanekawaii2",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-19T19:07:10.000Z",
+        "description": "你们所有人都欠我的，必须得赎罪知道不",
+        "id": "2024561362874355717",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2106012505596440577",
+        "name": "正義のタルト",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2024561362874355717/1780788804",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2034311735734325252/lCu8vc6D_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 102,
+          "following_count": 109,
+          "like_count": 130,
+          "listed_count": 0,
+          "media_count": 17,
+          "tweet_count": 118
+        },
+        "url": "",
+        "username": "batsu_emotion",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

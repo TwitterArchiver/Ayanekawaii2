@@ -1,0 +1,282 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1786771245750755328",
+    "conversation_id": "2116445546613448878",
+    "created_at": "2026-10-31T08:21:54.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T09:21:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116445546613448878"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1946149148878852096",
+          "start": 3,
+          "username": "todorokidoya1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116445546613448878",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116445470088482855",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "RT @todorokidoya1: 我们麦大姐的思维就是不一样哈 得再多练练自我洗脑之我不是麦子只是收了几十个操自己逼男人的十万大米 随地大小便施展重力 两头堵之既要当婊子还要立牌坊 当麦子之装无辜可爱别人都有罪 我没错我没错就是你们情商低😭😭 麦子赶紧国に帰れ去寻找下一个包…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 564,
+        "media_key": "3_2116445461586563072",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV8f7xRa0AAt0oz.jpg",
+        "width": 356
+      },
+      {
+        "height": 564,
+        "media_key": "3_2116445461397766144",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV8f7wkaAAAk8xt.jpg",
+        "width": 530
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1786771245750755328",
+        "conversation_id": "2116445546613448878",
+        "created_at": "2026-10-31T08:21:54.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T09:21:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116445546613448878"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1946149148878852096",
+              "start": 3,
+              "username": "todorokidoya1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116445546613448878",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116445470088482855",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "RT @todorokidoya1: 我们麦大姐的思维就是不一样哈 得再多练练自我洗脑之我不是麦子只是收了几十个操自己逼男人的十万大米 随地大小便施展重力 两头堵之既要当婊子还要立牌坊 当麦子之装无辜可爱别人都有罪 我没错我没错就是你们情商低😭😭 麦子赶紧国に帰れ去寻找下一个包…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116445461586563072",
+            "3_2116445461397766144"
+          ]
+        },
+        "author_id": "1946149148878852096",
+        "conversation_id": "2116445470088482855",
+        "created_at": "2026-10-31T08:21:36.000Z",
+        "display_text_range": [
+          0,
+          126
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T09:21:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116445470088482855"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/q6GvRyPGUI",
+              "end": 150,
+              "expanded_url": "https://x.com/todorokidoya1/status/2116445470088482855/photo/1",
+              "media_key": "3_2116445461586563072",
+              "start": 127,
+              "url": "https://t.co/q6GvRyPGUI"
+            },
+            {
+              "display_url": "pic.x.com/q6GvRyPGUI",
+              "end": 150,
+              "expanded_url": "https://x.com/todorokidoya1/status/2116445470088482855/photo/1",
+              "media_key": "3_2116445461397766144",
+              "start": 127,
+              "url": "https://t.co/q6GvRyPGUI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116445470088482855",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2116445461586563072"
+          },
+          {
+            "media_key": "3_2116445461397766144"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "我们麦大姐的思维就是不一样哈 得再多练练自我洗脑之我不是麦子只是收了几十个操自己逼男人的十万大米 随地大小便施展重力 两头堵之既要当婊子还要立牌坊 当麦子之装无辜可爱别人都有罪 我没错我没错就是你们情商低😭😭 麦子赶紧国に帰れ去寻找下一个包养你的嫖客呀 希望继1500一次和打死你之后能继续找到给你爆大米买紧急避孕药的下一任嫖客哈 加油😍😍😍"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "other",
+        "text": "我们麦大姐的思维就是不一样哈 得再多练练自我洗脑之我不是麦子只是收了几十个操自己逼男人的十万大米 随地大小便施展重力 两头堵之既要当婊子还要立牌坊 当麦子之装无辜可爱别人都有罪 我没错我没错就是你们情商低😭😭 麦子赶紧国に帰れ去寻找下一个包养你的嫖客呀 https://t.co/q6GvRyPGUI"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-04T14:54:06.000Z",
+        "description": "小白是我家狗的名字@todorokidoya1\n你可能需要的刻板印象：08/isfp/she/her/Bisexual丨🇯🇵東京留学生/学部考学中丨视奸随意 我开心全世界第一重要",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 9,
+                "username": "todorokidoya1"
+              }
+            ]
+          }
+        },
+        "id": "1786771245750755328",
+        "is_identity_verified": false,
+        "location": "不死会相逢",
+        "most_recent_tweet_id": "2116445546613448878",
+        "name": "萌小月",
+        "pinned_tweet_id": "2116186560689578178",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1786771245750755328/1780847448",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089218334667788288/kDANtfwN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 516,
+          "following_count": 322,
+          "like_count": 2993,
+          "listed_count": 2,
+          "media_count": 339,
+          "tweet_count": 3221
+        },
+        "url": "",
+        "username": "Ayanekawaii2",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-18T10:05:17.000Z",
+        "description": "到死为止的人生全部献给你了@Ayanekawaii2\n小号@o0omftft",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 26,
+                "start": 13,
+                "username": "Ayanekawaii2"
+              },
+              {
+                "end": 38,
+                "start": 29,
+                "username": "o0omftft"
+              }
+            ]
+          }
+        },
+        "id": "1946149148878852096",
+        "is_identity_verified": false,
+        "location": "绘画世界",
+        "most_recent_tweet_id": "2116445470088482855",
+        "name": "0o0",
+        "pinned_tweet_id": "2103138248113692692",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1946149148878852096/1753153892",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1947494571715461120/yN7x2Gqe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 535,
+          "following_count": 586,
+          "like_count": 85686,
+          "listed_count": 0,
+          "media_count": 528,
+          "tweet_count": 5539
+        },
+        "url": "",
+        "username": "todorokidoya1",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

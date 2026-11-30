@@ -1,0 +1,319 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2105725148200681472",
+        "3_2105725148230041600",
+        "3_2105725148204773376",
+        "3_2105725148594905089"
+      ]
+    },
+    "author_id": "1786771245750755328",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Cities around the world",
+          "id": "156",
+          "name": "Cities"
+        },
+        "entity": {
+          "description": "Nagoya",
+          "id": "859408970473066496",
+          "name": "Nagoya"
+        }
+      }
+    ],
+    "conversation_id": "2105725155456762352",
+    "created_at": "2026-10-01T18:22:54.000Z",
+    "display_text_range": [
+      0,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-01T19:22:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2105725155456762352"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/e35002RGCU",
+          "end": 59,
+          "expanded_url": "https://x.com/Ayanekawaii2/status/2105725155456762352/photo/1",
+          "media_key": "3_2105725148200681472",
+          "start": 36,
+          "url": "https://t.co/e35002RGCU"
+        },
+        {
+          "display_url": "pic.x.com/e35002RGCU",
+          "end": 59,
+          "expanded_url": "https://x.com/Ayanekawaii2/status/2105725155456762352/photo/1",
+          "media_key": "3_2105725148230041600",
+          "start": 36,
+          "url": "https://t.co/e35002RGCU"
+        },
+        {
+          "display_url": "pic.x.com/e35002RGCU",
+          "end": 59,
+          "expanded_url": "https://x.com/Ayanekawaii2/status/2105725155456762352/photo/1",
+          "media_key": "3_2105725148204773376",
+          "start": 36,
+          "url": "https://t.co/e35002RGCU"
+        },
+        {
+          "display_url": "pic.x.com/e35002RGCU",
+          "end": 59,
+          "expanded_url": "https://x.com/Ayanekawaii2/status/2105725155456762352/photo/1",
+          "media_key": "3_2105725148594905089",
+          "start": 36,
+          "url": "https://t.co/e35002RGCU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105725155456762352",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2105725148200681472"
+      },
+      {
+        "media_key": "3_2105725148230041600"
+      },
+      {
+        "media_key": "3_2105725148204773376"
+      },
+      {
+        "media_key": "3_2105725148594905089"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "名古屋耍起吃起嘛 这酒店太舒服了 感觉是我最近一年半住过的最好的酒店。 https://t.co/e35002RGCU"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2105725148200681472",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTkJ3Z0bwAA-LfT.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2105725148230041600",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTkJ3Z7bwAAmNZp.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2105725148204773376",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTkJ3Z1aMAAKBlY.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2105725148594905089",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTkJ3bSbIAElHzV.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105725148200681472",
+            "3_2105725148230041600",
+            "3_2105725148204773376",
+            "3_2105725148594905089"
+          ]
+        },
+        "author_id": "1786771245750755328",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Cities around the world",
+              "id": "156",
+              "name": "Cities"
+            },
+            "entity": {
+              "description": "Nagoya",
+              "id": "859408970473066496",
+              "name": "Nagoya"
+            }
+          }
+        ],
+        "conversation_id": "2105725155456762352",
+        "created_at": "2026-10-01T18:22:54.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T19:22:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105725155456762352"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/e35002RGCU",
+              "end": 59,
+              "expanded_url": "https://x.com/Ayanekawaii2/status/2105725155456762352/photo/1",
+              "media_key": "3_2105725148200681472",
+              "start": 36,
+              "url": "https://t.co/e35002RGCU"
+            },
+            {
+              "display_url": "pic.x.com/e35002RGCU",
+              "end": 59,
+              "expanded_url": "https://x.com/Ayanekawaii2/status/2105725155456762352/photo/1",
+              "media_key": "3_2105725148230041600",
+              "start": 36,
+              "url": "https://t.co/e35002RGCU"
+            },
+            {
+              "display_url": "pic.x.com/e35002RGCU",
+              "end": 59,
+              "expanded_url": "https://x.com/Ayanekawaii2/status/2105725155456762352/photo/1",
+              "media_key": "3_2105725148204773376",
+              "start": 36,
+              "url": "https://t.co/e35002RGCU"
+            },
+            {
+              "display_url": "pic.x.com/e35002RGCU",
+              "end": 59,
+              "expanded_url": "https://x.com/Ayanekawaii2/status/2105725155456762352/photo/1",
+              "media_key": "3_2105725148594905089",
+              "start": 36,
+              "url": "https://t.co/e35002RGCU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105725155456762352",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2105725148200681472"
+          },
+          {
+            "media_key": "3_2105725148230041600"
+          },
+          {
+            "media_key": "3_2105725148204773376"
+          },
+          {
+            "media_key": "3_2105725148594905089"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "名古屋耍起吃起嘛 这酒店太舒服了 感觉是我最近一年半住过的最好的酒店。 https://t.co/e35002RGCU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-04T14:54:06.000Z",
+        "description": "小白是我家狗的名字@todorokidoya1\n你可能需要的刻板印象：08/isfp/she/her/Bisexual丨🇯🇵東京留学生/学部考学中/日本語N2レベル丨低精力低能量社交苦手 消息随机回丨视奸随意 我开心全世界第一重要",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 9,
+                "username": "todorokidoya1"
+              }
+            ]
+          }
+        },
+        "id": "1786771245750755328",
+        "is_identity_verified": false,
+        "location": "不死会相逢",
+        "most_recent_tweet_id": "2105725155456762352",
+        "name": "萌小月",
+        "pinned_tweet_id": "2056314378048450652",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1786771245750755328/1780847448",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089218334667788288/kDANtfwN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 512,
+          "following_count": 324,
+          "like_count": 2645,
+          "listed_count": 2,
+          "media_count": 323,
+          "tweet_count": 3121
+        },
+        "url": "",
+        "username": "Ayanekawaii2",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

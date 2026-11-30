@@ -1,0 +1,228 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1786771245750755328",
+    "conversation_id": "2111150957874782598",
+    "created_at": "2026-10-16T17:43:06.000Z",
+    "display_text_range": [
+      0,
+      39
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T18:43:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111150957874782598"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1448193163101818884",
+          "start": 3,
+          "username": "kurounmo6"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111150957874782598",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2794
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110946369431355749",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @kurounmo6: 今までの人生も全部誤報なので取り消しお願いします"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1786771245750755328",
+        "conversation_id": "2111150957874782598",
+        "created_at": "2026-10-16T17:43:06.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T18:43:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111150957874782598"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1448193163101818884",
+              "start": 3,
+              "username": "kurounmo6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111150957874782598",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2794
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110946369431355749",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @kurounmo6: 今までの人生も全部誤報なので取り消しお願いします"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1448193163101818884",
+        "conversation_id": "2110946369431355749",
+        "created_at": "2026-10-16T04:10:08.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T05:10:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110946369431355749"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2110946369431355749",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 563,
+          "impression_count": 363137,
+          "like_count": 34601,
+          "quote_count": 110,
+          "reply_count": 37,
+          "retweet_count": 2794
+        },
+        "reply_settings": "everyone",
+        "text": "今までの人生も全部誤報なので取り消しお願いします"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-04T14:54:06.000Z",
+        "description": "小白是我家狗的名字@todorokidoya1\n你可能需要的刻板印象：08/isfp/she/her/Bisexual丨🇯🇵東京留学生/学部考学中丨视奸随意 我开心全世界第一重要",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 9,
+                "username": "todorokidoya1"
+              }
+            ]
+          }
+        },
+        "id": "1786771245750755328",
+        "is_identity_verified": false,
+        "location": "不死会相逢",
+        "most_recent_tweet_id": "2111150957874782598",
+        "name": "萌小月",
+        "pinned_tweet_id": "2056314378048450652",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1786771245750755328/1780847448",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089218334667788288/kDANtfwN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 516,
+          "following_count": 323,
+          "like_count": 2838,
+          "listed_count": 2,
+          "media_count": 329,
+          "tweet_count": 3162
+        },
+        "url": "",
+        "username": "Ayanekawaii2",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T07:46:08.000Z",
+        "description": "町かどで見つけた大事な宝物",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "marshmallow-qa.com/aht2eh41wvopy9…",
+                "end": 23,
+                "expanded_url": "https://marshmallow-qa.com/aht2eh41wvopy91?t=yk8MMq&utm_medium=url_text&utm_source=promotion",
+                "start": 0,
+                "url": "https://t.co/5F6iIJ2BeT"
+              }
+            ]
+          }
+        },
+        "id": "1448193163101818884",
+        "is_identity_verified": false,
+        "location": "地底凍学部B1",
+        "most_recent_tweet_id": "2111148386116333703",
+        "name": "千里",
+        "pinned_tweet_id": "2096856699722498227",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448193163101818884/1791883388",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109677063124967424/a7NzagvR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 493,
+          "following_count": 390,
+          "like_count": 37122,
+          "listed_count": 6,
+          "media_count": 346,
+          "tweet_count": 3165
+        },
+        "url": "https://t.co/5F6iIJ2BeT",
+        "username": "kurounmo6",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

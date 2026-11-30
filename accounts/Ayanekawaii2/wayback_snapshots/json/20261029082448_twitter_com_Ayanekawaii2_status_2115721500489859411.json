@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1786771245750755328",
+    "conversation_id": "2115721500489859411",
+    "created_at": "2026-10-29T08:24:48.000Z",
+    "display_text_range": [
+      0,
+      77
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T09:24:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115721500489859411"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/todorokidoya1/…",
+          "end": 101,
+          "expanded_url": "https://twitter.com/todorokidoya1/status/2115720722371031324",
+          "start": 78,
+          "url": "https://t.co/MQVTlJzUZI"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115721500489859411",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115720722371031324",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我考上了大专😭\n我能专升本🥴\n你不能本升专🥺\n但是呢我现在专升本上岸了🤫\n大专的同学我早就删掉了🙂‍↔️\n专是专本是本我们间隔着墙🚪\n告诉你一个字🤭\n狂🫪 https://t.co/MQVTlJzUZI"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1786771245750755328",
+        "conversation_id": "2115721500489859411",
+        "created_at": "2026-10-29T08:24:48.000Z",
+        "display_text_range": [
+          0,
+          77
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T09:24:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115721500489859411"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/todorokidoya1/…",
+              "end": 101,
+              "expanded_url": "https://twitter.com/todorokidoya1/status/2115720722371031324",
+              "start": 78,
+              "url": "https://t.co/MQVTlJzUZI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115721500489859411",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115720722371031324",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我考上了大专😭\n我能专升本🥴\n你不能本升专🥺\n但是呢我现在专升本上岸了🤫\n大专的同学我早就删掉了🙂‍↔️\n专是专本是本我们间隔着墙🚪\n告诉你一个字🤭\n狂🫪 https://t.co/MQVTlJzUZI"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1946149148878852096",
+        "conversation_id": "2115720722371031324",
+        "created_at": "2026-10-29T08:21:43.000Z",
+        "display_text_range": [
+          0,
+          118
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T09:19:53.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115720263635730822",
+          "2115720722371031324"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115720722371031324",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "other",
+        "text": "大专麦子戾气大 大专麦子爱反问 大专麦子爱洗脑 大专麦子专升辍 大专麦子敏感肌 大专麦子爱卖逼 大专麦子爱造谣 大专麦子爱门槛  大专麦子爱复述 麦子嫖客一家亲 麦麦麦麦麦麦麦 来推特都是卖逼的都不是好人 我有理就是我有理呜呜呜 😭😭😭"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-04T14:54:06.000Z",
+        "description": "小白是我家狗的名字@todorokidoya1\n你可能需要的刻板印象：08/isfp/she/her/Bisexual丨🇯🇵東京留学生/学部考学中丨视奸随意 我开心全世界第一重要",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 9,
+                "username": "todorokidoya1"
+              }
+            ]
+          }
+        },
+        "id": "1786771245750755328",
+        "is_identity_verified": false,
+        "location": "不死会相逢",
+        "most_recent_tweet_id": "2115721500489859411",
+        "name": "萌小月",
+        "pinned_tweet_id": "2056314378048450652",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1786771245750755328/1780847448",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089218334667788288/kDANtfwN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 520,
+          "following_count": 325,
+          "like_count": 2967,
+          "listed_count": 2,
+          "media_count": 336,
+          "tweet_count": 3210
+        },
+        "url": "",
+        "username": "Ayanekawaii2",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-18T10:05:17.000Z",
+        "description": "到死为止的人生全部献给你了@Ayanekawaii2\n小号@o0omftft",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 26,
+                "start": 13,
+                "username": "Ayanekawaii2"
+              },
+              {
+                "end": 38,
+                "start": 29,
+                "username": "o0omftft"
+              }
+            ]
+          }
+        },
+        "id": "1946149148878852096",
+        "is_identity_verified": false,
+        "location": "绘画世界",
+        "most_recent_tweet_id": "2115720722371031324",
+        "name": "0o0",
+        "pinned_tweet_id": "2103138248113692692",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1946149148878852096/1753153892",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1947494571715461120/yN7x2Gqe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 536,
+          "following_count": 587,
+          "like_count": 85458,
+          "listed_count": 0,
+          "media_count": 528,
+          "tweet_count": 5531
+        },
+        "url": "",
+        "username": "todorokidoya1",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

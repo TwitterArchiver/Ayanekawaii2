@@ -1,0 +1,413 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1786771245750755328",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "description": "Wellness & Health",
+          "id": "903303816698671104",
+          "name": "Wellness and health"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Physical Wellness",
+          "id": "918538775055048704",
+          "name": "Physical Wellness"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Agriculture",
+          "id": "1087759183565340673",
+          "name": "Agriculture"
+        }
+      },
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "description": "Physical Therapy",
+          "id": "1052643690735259648",
+          "name": "Physical Therapy"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Science",
+          "id": "854692455005921281",
+          "name": "Science"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Agriculture",
+          "id": "1087759183565340673",
+          "name": "Agriculture"
+        }
+      },
+      {
+        "domain": {
+          "description": "Cities around the world",
+          "id": "156",
+          "name": "Cities"
+        },
+        "entity": {
+          "description": "Tokyo",
+          "id": "855095546553393152",
+          "name": "Tokyo"
+        }
+      }
+    ],
+    "conversation_id": "2111160422569214291",
+    "created_at": "2026-10-16T18:20:42.000Z",
+    "display_text_range": [
+      0,
+      148
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T19:20:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111160422569214291"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 133,
+          "start": 122,
+          "tag": "1亿2380万分の1"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 148,
+          "id": "2110354272944832512",
+          "start": 134,
+          "username": "RS_Developing"
+        }
+      ],
+      "urls": [
+        {
+          "description": "どこに、誰の子として生まれるかは選べません。実際の統計で決まる、日本版人生シミュレーション。",
+          "display_url": "rs-developing26.github.io/1oku2380man/",
+          "end": 121,
+          "expanded_url": "https://rs-developing26.github.io/1oku2380man/",
+          "images": [
+            {
+              "height": 630,
+              "url": "https://pbs.twimg.com/news_img/2110355733825105920/szMelTqr?format=jpg&name=orig",
+              "width": 1200
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2110355733825105920/szMelTqr?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 98,
+          "status": 200,
+          "title": "1億2380万分の1 ― 日本で生まれ、一度きりの人生を生きる",
+          "unwound_url": "https://rs-developing26.github.io/1oku2380man/",
+          "url": "https://t.co/Bko8pcDwJi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111160422569214291",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "[1亿2380万分之一] 井川枫花的一生\"独自生活的人\"\n走这条路的人13分之一\n生于埼玉县川口市，東京農業大学第三高校→旭川市立大学保健福祉学部→元理学療法士。单身。92岁，衰老。\n玩家：彩音\nhttps://t.co/Bko8pcDwJi\n#1亿2380万分の1 @RS_Developing"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1786771245750755328",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Wellness & Health",
+              "id": "903303816698671104",
+              "name": "Wellness and health"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Physical Wellness",
+              "id": "918538775055048704",
+              "name": "Physical Wellness"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Agriculture",
+              "id": "1087759183565340673",
+              "name": "Agriculture"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Physical Therapy",
+              "id": "1052643690735259648",
+              "name": "Physical Therapy"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Science",
+              "id": "854692455005921281",
+              "name": "Science"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Agriculture",
+              "id": "1087759183565340673",
+              "name": "Agriculture"
+            }
+          },
+          {
+            "domain": {
+              "description": "Cities around the world",
+              "id": "156",
+              "name": "Cities"
+            },
+            "entity": {
+              "description": "Tokyo",
+              "id": "855095546553393152",
+              "name": "Tokyo"
+            }
+          }
+        ],
+        "conversation_id": "2111160422569214291",
+        "created_at": "2026-10-16T18:20:42.000Z",
+        "display_text_range": [
+          0,
+          148
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T19:20:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111160422569214291"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 133,
+              "start": 122,
+              "tag": "1亿2380万分の1"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 148,
+              "id": "2110354272944832512",
+              "start": 134,
+              "username": "RS_Developing"
+            }
+          ],
+          "urls": [
+            {
+              "description": "どこに、誰の子として生まれるかは選べません。実際の統計で決まる、日本版人生シミュレーション。",
+              "display_url": "rs-developing26.github.io/1oku2380man/",
+              "end": 121,
+              "expanded_url": "https://rs-developing26.github.io/1oku2380man/",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2110355733825105920/szMelTqr?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2110355733825105920/szMelTqr?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 98,
+              "status": 200,
+              "title": "1億2380万分の1 ― 日本で生まれ、一度きりの人生を生きる",
+              "unwound_url": "https://rs-developing26.github.io/1oku2380man/",
+              "url": "https://t.co/Bko8pcDwJi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111160422569214291",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "[1亿2380万分之一] 井川枫花的一生\"独自生活的人\"\n走这条路的人13分之一\n生于埼玉县川口市，東京農業大学第三高校→旭川市立大学保健福祉学部→元理学療法士。单身。92岁，衰老。\n玩家：彩音\nhttps://t.co/Bko8pcDwJi\n#1亿2380万分の1 @RS_Developing"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-04T14:54:06.000Z",
+        "description": "小白是我家狗的名字@todorokidoya1\n你可能需要的刻板印象：08/isfp/she/her/Bisexual丨🇯🇵東京留学生/学部考学中丨视奸随意 我开心全世界第一重要",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 9,
+                "username": "todorokidoya1"
+              }
+            ]
+          }
+        },
+        "id": "1786771245750755328",
+        "is_identity_verified": false,
+        "location": "不死会相逢",
+        "most_recent_tweet_id": "2111160422569214291",
+        "name": "萌小月",
+        "pinned_tweet_id": "2056314378048450652",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1786771245750755328/1780847448",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089218334667788288/kDANtfwN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 516,
+          "following_count": 324,
+          "like_count": 2839,
+          "listed_count": 2,
+          "media_count": 329,
+          "tweet_count": 3162
+        },
+        "url": "",
+        "username": "Ayanekawaii2",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-14T12:58:32.000Z",
+        "description": "Engineering student / indie developer 🛠\nGames, apps & web tools | 開発のご依頼はDMへ",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "rs-developing26.github.io/1oku2380man",
+                "end": 23,
+                "expanded_url": "http://rs-developing26.github.io/1oku2380man",
+                "start": 0,
+                "url": "https://t.co/MKKREH9IJy"
+              }
+            ]
+          }
+        },
+        "id": "2110354272944832512",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111081035094196594",
+        "name": "R's Developing｜1億2380万分の1 🇯🇵🇺🇸🇰🇷🇨🇳",
+        "pinned_tweet_id": "2110360027949395972",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2110354272944832512/1791983230",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110355587548819456/rzkV0JSP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1507,
+          "following_count": 8,
+          "like_count": 547,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 14
+        },
+        "url": "https://t.co/MKKREH9IJy",
+        "username": "RS_Developing",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
