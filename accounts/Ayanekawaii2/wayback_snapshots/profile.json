@@ -1,7 +1,7 @@
 {
   "name": "萌小月",
   "username": "@Ayanekawaii2",
-  "bio": "到死为止的人生全部献给我吧@todorokidoya1\n你可能需要的刻板印象：08/isfp/she/her/Bisexual丨🇯🇵東京留学生/学部考学中/日本語N2レベル丨低精力低能量社交苦手 消息随机回丨视奸随意 我开心全世界第一重要",
+  "bio": "小白是我家狗的名字@todorokidoya1\n你可能需要的刻板印象：08/isfp/she/her/Bisexual丨🇯🇵東京留学生/学部考学中丨视奸随意 我开心全世界第一重要",
   "location": "不死会相逢",
   "link": "",
   "avatar": "avatar/avatar.jpg",
@@ -11,8 +11,8 @@
   "bio_entities": {
     "mentions": [
       {
-        "end": 27,
-        "start": 13,
+        "end": 23,
+        "start": 9,
         "username": "todorokidoya1"
       }
     ]
